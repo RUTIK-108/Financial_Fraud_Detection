@@ -17,7 +17,7 @@ An end-to-end machine learning prototype for detecting potentially fraudulent cr
 
 ## Architecture
 
-> For the complete design (training pipeline, model artifact, prediction service, database, API, dashboard, deployment and trade-offs), see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+> Architecture diagrams and key components: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ```mermaid
 flowchart TD
