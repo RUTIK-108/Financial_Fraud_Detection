@@ -3,7 +3,7 @@
 ## System diagram
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph Training["① Offline training (notebooks)"]
         A[creditcard.csv] --> B[Clean + stratified split]
         B --> C[Compare 9 models<br/>LR · RF · XGBoost]
