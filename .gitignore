@@ -1,0 +1,19 @@
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Large or local-only data (full dataset is 150 MB; download it from Kaggle: mlg-ulb/creditcardfraud)
+data/creditcard.csv
+data/credit.csv
+data/processed/
+notebooks/data/
+
+# Local SQLite ledger (recreated and seeded automatically on first run)
+databases/*.db
+databases/*.db-*
+
+# Personal study notes
+FraudGuard_AI_Interview_Revision_Guide.pdf

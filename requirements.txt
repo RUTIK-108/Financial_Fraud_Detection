@@ -1,0 +1,19 @@
+# Pinned to the versions the saved model was trained with (see models/final_model_metadata.json).
+# Serialized scikit-learn / XGBoost pipelines are version-sensitive: change these together, then retrain.
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+scipy==1.18.1
+joblib==1.6.0
+
+# Dashboard
+streamlit==1.68.0
+plotly==7.2.0
+
+# Optional REST backend (src/main.py)
+fastapi==0.165.2
+uvicorn==0.55.0
+pydantic==2.14.4
+requests==2.34.2

@@ -1,0 +1,11 @@
+Selection_Criterion,Best_Model
+Highest Accuracy,RF SMOTE
+Highest Precision,XGB Baseline
+Highest Recall,LR Weighted
+Highest F1 Score,RF SMOTE
+Highest ROC AUC,LR Baseline
+Highest Average Precision,RF Baseline
+Lowest False Negatives,LR Weighted
+Lowest False Positives,XGB Baseline
+Lowest Estimated Cost,LR SMOTE
+Provisional Best Overall,RF Baseline
